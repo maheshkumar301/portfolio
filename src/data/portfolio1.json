@@ -1,0 +1,219 @@
+{
+  "personalInfo": {
+    "name": "Maheshkumar S",
+    "role": ["Software Engineer", "Full Stack Developer", "Mobile App Developer"],
+    "experience": "2.5+",
+    "email": "maheshkumar30102@gmail.com",
+    "phone": "9585233804",
+    "location": "Tiruvannamalai",
+    "github": "https://github.com/maheshkumar301",
+    "linkedin": "https://linkedin.com/in/maheshkumar-s-5722a31b7",
+    "about": "Software Engineer with 2.5 years of experience building web, mobile, and desktop applications using Angular, React.js, Flutter, Python, Django, Ionic, and Electron.js. Skilled in REST APIs, PostgreSQL, HL7 integration, and Tailwind CSS. Passionate about transforming ideas into digital reality."
+  },
+  "skills": {
+    "frontend": [
+      { "name": "Angular", "level": 90 },
+      { "name": "React.js", "level": 85 },
+      { "name": "TypeScript", "level": 85 },
+      { "name": "JavaScript", "level": 90 },
+      { "name": "HTML5 & CSS3", "level": 95 },
+      { "name": "Tailwind CSS", "level": 95 },
+      { "name": "Bootstrap 5", "level": 85 }
+    ],
+    "backend": [
+      { "name": "Python", "level": 80 },
+      { "name": "Django", "level": 85 },
+      { "name": "Django REST Framework", "level": 85 },
+      { "name": "REST APIs", "level": 90 }
+    ],
+    "mobile": [
+      { "name": "Flutter", "level": 90 },
+      { "name": "Ionic", "level": 80 }
+    ],
+    "desktop": [
+      { "name": "Electron.js", "level": 75 }
+    ],
+    "database": [
+      { "name": "PostgreSQL", "level": 85 },
+      { "name": "MySQL", "level": 75 }
+    ],
+    "tools": [
+      { "name": "Git & GitHub", "level": 90 },
+      { "name": "Postman", "level": 95 },
+      { "name": "VS Code", "level": 95 },
+      { "name": "Android Studio", "level": 85 }
+    ],
+    "deployment": [
+      { "name": "Docker", "level": 75 },
+      { "name": "Nginx & Gunicorn", "level": 75 },
+      { "name": "Linux", "level": 80 },
+      { "name": "Play Store Deployment", "level": 85 }
+    ],
+    "domain": [
+      { "name": "HL7 Integration", "level": 85 },
+      { "name": "Medical Billing", "level": 90 },
+      { "name": "Embedded & IoT", "level": 70 }
+    ]
+  },
+  "experiences": [
+    {
+      "id": 1,
+      "company": "MyFluiditi Software Solutions",
+      "role": "Software Engineer",
+      "period": "06/2026 – Present",
+      "location": "Chennai",
+      "projects": [
+        "Medical Billing",
+        "Claims Management",
+        "Payment Processing",
+        "Provider Management",
+        "Django REST Framework"
+      ],
+      "description": "Built modules for Medical Billing, Claims Management, Payment Processing, and Provider Management. Developed and integrated REST APIs using Django REST Framework for secure healthcare data exchange."
+    },
+    {
+      "id": 2,
+      "company": "Yangoos Technologies",
+      "role": "Software Engineer",
+      "period": "01/2024 – 05/2026",
+      "location": "Chennai",
+      "projects": [
+        "POS & KOT",
+        "Betting Management",
+        "Shipment Tracking",
+        "Healthcare Automation",
+        "Job Portal"
+      ],
+      "description": "Developed POS & KOT applications using Angular, Ionic, and Electron.js. Built Betting Management modules and dashboards using Angular. Developed Import & Export Shipment Tracking apps. Built Medical Billing & Healthcare Automation using React, Flutter, Python, Django, and PostgreSQL."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Medical Billing & Healthcare Automation",
+      "tech": ["React", "Flutter", "Python", "Django", "PostgreSQL"],
+      "description": "Patient management, appointments, billing, claims, payments, HL7 integration, Django REST APIs.",
+      "category": "Web"
+    },
+    {
+      "id": 2,
+      "title": "Offline POS System",
+      "tech": ["Angular", "Ionic", "Electron.js"],
+      "description": "POS billing, KOT, offline sales, Electron desktop application with local file storage.",
+      "category": "Desktop"
+    },
+    {
+      "id": 3,
+      "title": "Shipment Tracking System",
+      "tech": ["React.js", "Flutter"],
+      "description": "React.js and Flutter application for import/export logistics and real-time tracking.",
+      "category": "Mobile"
+    },
+    {
+      "id": 4,
+      "title": "Betting Platform",
+      "tech": ["Angular", "REST API"],
+      "description": "Angular-based dashboard with authentication, authorization, and REST API integration.",
+      "category": "Web"
+    },
+    {
+      "id": 5,
+      "title": "Resume Builder App",
+      "tech": ["Flutter"],
+      "description": "Developed a mobile application to create, edit, preview, and export professional resumes with customizable templates.",
+      "category": "Mobile"
+    },
+    {
+      "id": 6,
+      "title": "Vault Manager",
+      "tech": ["Flutter"],
+      "description": "Built a secure password and document manager with encrypted local storage.",
+      "category": "Mobile"
+    },
+    {
+      "id": 7,
+      "title": "Auto Scroll App",
+      "tech": ["Flutter"],
+      "description": "Developed an application that automatically scrolls screen content with adjustable speed for hands-free reading and presentations.",
+      "category": "Mobile"
+    },
+    {
+      "id": 8,
+      "title": "Job Portal",
+      "tech": ["Flutter", "REST API"],
+      "description": "Developed a Flutter-based Job Portal application with job search, filters, profile management, job applications, and REST API integration.",
+      "category": "Mobile"
+    },
+    {
+      "id": 9,
+      "title": "Gas Leakage Monitoring System",
+      "tech": ["Embedded Systems", "IoT"],
+      "description": "Initiative to prevent explosions caused by flammable industrial gas leaks, guided by IBM.",
+      "category": "Other"
+    },
+    {
+      "id": 10,
+      "title": "Gesture Translator using Smart Gloves",
+      "tech": ["Flex Sensors", "GSM Module"],
+      "description": "System for translating hand gestures into text and messages using flex sensors.",
+      "category": "Other"
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "University College Of Engineering Kanchipuram",
+      "degree": "B.E-ECE",
+      "field": "Electronics and Communication Engineering",
+      "period": "06/2019 – 06/2023",
+      "details": "8.47 CGPA"
+    },
+    {
+      "id": 2,
+      "institution": "Dhivya Matric Hr. Sec School",
+      "degree": "HSC",
+      "field": "State Board",
+      "period": "2018 – 2019",
+      "details": "87.6%"
+    },
+    {
+      "id": 3,
+      "institution": "Annai Renugammbal Matric Hr. Sec School",
+      "degree": "SSLC",
+      "field": "State Board",
+      "period": "2016 – 2017",
+      "details": "93.4%"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "name": "Python Course Completed",
+      "issuer": "Edu Ex",
+      "date": "2023"
+    },
+    {
+      "id": 2,
+      "name": "Responsive Web Design",
+      "issuer": "FreeCodeCamp",
+      "date": "2023"
+    },
+    {
+      "id": 3,
+      "name": "Mission Amrit Sarovar Internship",
+      "issuer": "Water Bodies Rejuvenation",
+      "date": "2022"
+    },
+    {
+      "id": 4,
+      "name": "National Service Scheme (NSS)",
+      "issuer": "College NSS Chapter",
+      "date": "2022"
+    }
+  ],
+  "achievements": [
+    "Achieved 1st position in Technical Quiz in college.",
+    "Scored 60.2% in TCS National Qualifier Test.",
+    "Class Representative, 2022-2023."
+  ]
+}

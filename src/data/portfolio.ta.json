@@ -1,0 +1,156 @@
+{
+    "personalInfo": {
+        "name": "மகேஷ்குமார் எஸ்",
+        "role": [
+            "மென்பொருள் பொறியாளர்",
+            "முழு அடுக்கு டெவலப்பர்",
+            "மொபைல் ஆப் டெவலப்பர்"
+        ],
+        "experience": "2.5+ ஆண்டுகள்",
+        "email": "maheshkumar30102@gmail.com",
+        "phone": "9585233804",
+        "location": "திருவண்ணாமலை",
+        "github": "https://github.com/maheshkumar301",
+        "linkedin": "https://linkedin.com/in/maheshkumar-s-5722a31b7",
+        "about": "Angular, React.js, Flutter, Python, Django, Ionic மற்றும் Electron.js ஆகியவற்றைப் பயன்படுத்தி இணையம், மொபைல் மற்றும் டெஸ்க்டாப் பயன்பாடுகளை உருவாக்குவதில் 2.5+ வருட அனுபவமுள்ள மென்பொருள் பொறியாளர். RESTful API-களை உருவாக்குவதிலும், PostgreSQL உடன் பணியாற்றுவதிலும், HL7 தரநிலைகளை ஒருங்கிணைப்பதிலும், Tailwind CSS மூலம் சிறந்த பயனர் இடைமுகங்களை உருவாக்குவதிலும் நிபுணத்துவம் பெற்றவர். நிஜ உலகப் பிரச்சனைகளுக்கு டிஜிட்டல் தீர்வுகளை உருவாக்குவதில் ஆர்வமுள்ளவர்."
+    },
+    "skills": {
+        "frontend": [ { "name": "Angular", "level": 90 }, { "name": "React.js", "level": 85 }, { "name": "TypeScript", "level": 85 }, { "name": "JavaScript", "level": 90 }, { "name": "HTML5 & CSS3", "level": 95 }, { "name": "Tailwind CSS", "level": 95 }, { "name": "Bootstrap 5", "level": 85 } ],
+        "backend": [ { "name": "Python", "level": 80 }, { "name": "Django", "level": 85 }, { "name": "Django REST Framework", "level": 85 }, { "name": "RESTful APIs", "level": 90 } ],
+        "mobile": [ { "name": "Flutter", "level": 90 }, { "name": "Ionic", "level": 80 } ],
+        "desktop": [ { "name": "Electron.js", "level": 75 } ],
+        "database": [ { "name": "PostgreSQL", "level": 85 }, { "name": "MySQL", "level": 75 } ],
+        "tools": [ { "name": "Git & GitHub", "level": 90 }, { "name": "Postman", "level": 95 }, { "name": "VS Code", "level": 95 }, { "name": "Android Studio", "level": 85 } ],
+        "deployment": [ { "name": "Docker", "level": 75 }, { "name": "Nginx & Gunicorn", "level": 75 }, { "name": "Linux", "level": 80 }, { "name": "Google Play Store Deployment", "level": 85 } ],
+        "domain": [ { "name": "HL7 Integration", "level": 85 }, { "name": "Medical Billing", "level": 90 }, { "name": "Embedded Systems & IoT", "level": 70 } ]
+    },
+    "experiences": [
+        {
+            "id": 1,
+            "company": "MyFluiditi Software Solutions",
+            "role": "மென்பொருள் பொறியாளர்",
+            "period": "06/2026 – தற்போது",
+            "location": "சென்னை",
+            "projects": [ "Medical Billing", "Claims Management", "Payment Processing", "Provider Management", "Django REST Framework" ],
+            "description": "மருத்துவ பில்லிங், உரிமைகோரல் மேலாண்மை மற்றும் கட்டண செயலாக்கத்திற்கான தொகுதிகளை உருவாக்கினேன். பாதுகாப்பான சுகாதார தரவு பரிமாற்றத்திற்காக Django REST Framework ஐப் பயன்படுத்தி RESTful API-களை வடிவமைத்து ஒருங்கிணைத்தேன்."
+        },
+        {
+            "id": 2,
+            "company": "Yangoos Technologies",
+            "role": "மென்பொருள் பொறியாளர்",
+            "period": "01/2024 – 05/2026",
+            "location": "சென்னை",
+            "projects": [ "POS & KOT", "Betting Management", "Shipment Tracking", "Healthcare Automation", "Job Portal" ],
+            "description": "Angular, Ionic மற்றும் Electron.js பயன்படுத்தி POS மற்றும் KOT பயன்பாடுகளை உருவாக்கினேன். Angular மூலம் பந்தய மேலாண்மை (Betting Management) தொகுதிகளை அமைத்தேன். React.js, Flutter, Python, Django மற்றும் PostgreSQL பயன்படுத்தி மருத்துவ பில்லிங் மற்றும் சுகாதார தானியக்க தீர்வுகளுக்கு பங்களித்தேன்."
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "மருத்துவ பில்லிங் & சுகாதார தானியக்கம்",
+            "tech": [ "React.js", "Flutter", "Python", "Django", "PostgreSQL" ],
+            "description": "நோயாளி மேலாண்மை, பில்லிங், உரிமைகோரல் செயலாக்கம், HL7 ஒருங்கிணைப்பு மற்றும் Django RESTful API ஆகியவற்றை உள்ளடக்கிய ஒரு சுகாதார மேலாண்மை தளத்தை உருவாக்கினேன்.",
+            "category": "Web"
+        },
+        {
+            "id": 2,
+            "title": "ஆஃப்லைன் POS சிஸ்டம்",
+            "tech": [ "Angular", "Ionic", "Electron.js" ],
+            "description": "பில்லிங், KOT மேலாண்மை மற்றும் Electron.js மூலம் ஆஃப்லைன் தரவு சேமிப்பு கொண்ட Point of Sale (POS) பயன்பாட்டை உருவாக்கினேன்.",
+            "category": "Desktop"
+        },
+        {
+            "id": 3,
+            "title": "கப்பல் கண்காணிப்பு அமைப்பு (Shipment Tracking)",
+            "tech": [ "React.js", "Flutter" ],
+            "description": "இறக்குமதி மற்றும் ஏற்றுமதி கப்பல் கண்காணிப்புக்கான இணைய மற்றும் மொபைல் பயன்பாடுகளை உருவாக்கினேன்.",
+            "category": "Mobile"
+        },
+        {
+            "id": 4,
+            "title": "பந்தய தளம் (Betting Platform)",
+            "tech": [ "Angular", "REST API" ],
+            "description": "அங்கீகாரம், பயனர் மேலாண்மை மற்றும் REST API ஒருங்கிணைப்புடன் கூடிய Angular டாஷ்போர்டை உருவாக்கினேன்.",
+            "category": "Web"
+        },
+        {
+            "id": 5,
+            "title": "ரெஸ்யூம் பில்டர் ஆப்",
+            "tech": [ "Flutter" ],
+            "description": "தொழில்முறை ரெஸ்யூம்களை உருவாக்க, திருத்த மற்றும் பதிவிறக்க உதவும் ஒரு Flutter மொபைல் பயன்பாடு.",
+            "category": "Mobile"
+        },
+        {
+            "id": 6,
+            "title": "வால்ட் மேலாளர் (Vault Manager)",
+            "tech": [ "Flutter" ],
+            "description": "குறியாக்கம் செய்யப்பட்ட உள் சேமிப்புடன் பாதுகாப்பான கடவுச்சொல் மற்றும் ஆவண மேலாண்மை பயன்பாடு.",
+            "category": "Mobile"
+        },
+        {
+            "id": 7,
+            "title": "தானியங்கி ஸ்க்ரோல் ஆப் (Auto Scroll)",
+            "tech": [ "Flutter" ],
+            "description": "கைகளை பயன்படுத்தாமல் படிப்பதற்காக திரையின் உள்ளடக்கத்தை தானாக ஸ்க்ரோல் செய்யும் பயன்பாடு.",
+            "category": "Mobile"
+        },
+        {
+            "id": 8,
+            "title": "வேலைவாய்ப்பு தளம் (Job Portal)",
+            "tech": [ "Flutter", "REST API" ],
+            "description": "வேலை தேடல், சுயவிவர மேலாண்மை மற்றும் REST API ஒருங்கிணைப்பைக் கொண்ட Flutter அடிப்படையிலான வேலைவாய்ப்பு தளம்.",
+            "category": "Mobile"
+        },
+        {
+            "id": 9,
+            "title": "எரிவாயு கசிவு கண்காணிப்பு அமைப்பு",
+            "tech": [ "Embedded Systems", "IoT" ],
+            "description": "தொழில்துறை எரிவாயு கசிவுகளால் ஏற்படும் விபத்துக்களைத் தடுக்க IoT அடிப்படையிலான கண்காணிப்பு அமைப்பு. IBM வழிகாட்டுதலின் கீழ் உருவாக்கப்பட்டது.",
+            "category": "Other"
+        },
+        {
+            "id": 10,
+            "title": "ஸ்மார்ட் கையுறைகள் மூலம் சைகை மொழிபெயர்ப்பான்",
+            "tech": [ "Flex Sensors", "GSM Module" ],
+            "description": "ஃப்ளெக்ஸ் சென்சார்கள் மற்றும் ஜிஎஸ்எம் தகவல்தொடர்புகளைப் பயன்படுத்தி கை சைகைகளை உரைச் செய்திகளாக மொழிபெயர்க்கும் ஒரு ஸ்மார்ட் கையுறை அமைப்பு.",
+            "category": "Other"
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "institution": "University College of Engineering Kanchipuram",
+            "degree": "இளங்கலை பொறியியல் (B.E.)",
+            "field": "Electronics and Communication Engineering",
+            "period": "06/2019 – 06/2023",
+            "details": "CGPA: 8.47/10"
+        },
+        {
+            "id": 2,
+            "institution": "Dhivya Matric Higher Secondary School",
+            "degree": "மேல்நிலைப் பள்ளி சான்றிதழ் (HSC)",
+            "field": "State Board",
+            "period": "2018 – 2019",
+            "details": "87.6%"
+        },
+        {
+            "id": 3,
+            "institution": "Annai Renugambal Matric Higher Secondary School",
+            "degree": "பத்தாம் வகுப்பு சான்றிதழ் (SSLC)",
+            "field": "State Board",
+            "period": "2016 – 2017",
+            "details": "93.4%"
+        }
+    ],
+    "certifications": [
+        { "id": 1, "name": "Python Programming", "issuer": "Edu Ex", "date": "2023" },
+        { "id": 2, "name": "Responsive Web Design", "issuer": "FreeCodeCamp", "date": "2023" },
+        { "id": 3, "name": "Mission Amrit Sarovar Internship", "issuer": "Water Bodies Rejuvenation Initiative", "date": "2022" },
+        { "id": 4, "name": "National Service Scheme (NSS)", "issuer": "University NSS Chapter", "date": "2022" }
+    ],
+    "achievements": [
+        "கல்லூரியில் நடைபெற்ற தொழில்நுட்ப வினாடி வினா போட்டியில் முதலிடம் பெற்றேன்.",
+        "TCS National Qualifier Test (TCS NQT) இல் 60.2% மதிப்பெண் பெற்றேன்.",
+        "2022-2023 கல்வியாண்டில் வகுப்பு பிரதிநிதியாக (Class Representative) பணியாற்றினேன்."
+    ]
+}

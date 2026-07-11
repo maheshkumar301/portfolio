@@ -1,0 +1,156 @@
+{
+    "personalInfo": {
+        "name": "Maheshkumar S",
+        "role": [
+            "Ingeniero de Software",
+            "Desarrollador Full Stack",
+            "Desarrollador Móvil"
+        ],
+        "experience": "2.5+ Años",
+        "email": "maheshkumar30102@gmail.com",
+        "phone": "9585233804",
+        "location": "Tiruvannamalai",
+        "github": "https://github.com/maheshkumar301",
+        "linkedin": "https://linkedin.com/in/maheshkumar-s-5722a31b7",
+        "about": "Ingeniero de Software con más de 2.5 años de experiencia desarrollando aplicaciones web, móviles y de escritorio utilizando Angular, React.js, Flutter, Python, Django, Ionic y Electron.js. Experiencia en la creación de APIs RESTful, bases de datos PostgreSQL, integración de estándares HL7 y desarrollo de interfaces de usuario receptivas con Tailwind CSS. Apasionado por resolver problemas reales transformando ideas en soluciones digitales."
+    },
+    "skills": {
+        "frontend": [ { "name": "Angular", "level": 90 }, { "name": "React.js", "level": 85 }, { "name": "TypeScript", "level": 85 }, { "name": "JavaScript", "level": 90 }, { "name": "HTML5 & CSS3", "level": 95 }, { "name": "Tailwind CSS", "level": 95 }, { "name": "Bootstrap 5", "level": 85 } ],
+        "backend": [ { "name": "Python", "level": 80 }, { "name": "Django", "level": 85 }, { "name": "Django REST Framework", "level": 85 }, { "name": "RESTful APIs", "level": 90 } ],
+        "mobile": [ { "name": "Flutter", "level": 90 }, { "name": "Ionic", "level": 80 } ],
+        "desktop": [ { "name": "Electron.js", "level": 75 } ],
+        "database": [ { "name": "PostgreSQL", "level": 85 }, { "name": "MySQL", "level": 75 } ],
+        "tools": [ { "name": "Git & GitHub", "level": 90 }, { "name": "Postman", "level": 95 }, { "name": "VS Code", "level": 95 }, { "name": "Android Studio", "level": 85 } ],
+        "deployment": [ { "name": "Docker", "level": 75 }, { "name": "Nginx & Gunicorn", "level": 75 }, { "name": "Linux", "level": 80 }, { "name": "Google Play Store Deployment", "level": 85 } ],
+        "domain": [ { "name": "HL7 Integration", "level": 85 }, { "name": "Medical Billing", "level": 90 }, { "name": "Embedded Systems & IoT", "level": 70 } ]
+    },
+    "experiences": [
+        {
+            "id": 1,
+            "company": "MyFluiditi Software Solutions",
+            "role": "Ingeniero de Software",
+            "period": "06/2026 – Presente",
+            "location": "Chennai",
+            "projects": [ "Medical Billing", "Claims Management", "Payment Processing", "Provider Management", "Django REST Framework" ],
+            "description": "Desarrollé módulos para Facturación Médica, Gestión de Reclamos, Procesamiento de Pagos y Gestión de Proveedores. Diseñé e integré APIs RESTful seguras utilizando Django REST Framework para el intercambio de datos de atención médica."
+        },
+        {
+            "id": 2,
+            "company": "Yangoos Technologies",
+            "role": "Ingeniero de Software",
+            "period": "01/2024 – 05/2026",
+            "location": "Chennai",
+            "projects": [ "POS & KOT", "Betting Management", "Shipment Tracking", "Healthcare Automation", "Job Portal" ],
+            "description": "Desarrollé aplicaciones POS y KOT usando Angular, Ionic y Electron.js. Construí módulos de Gestión de Apuestas con Angular. Contribuí a soluciones de Facturación Médica y Automatización Sanitaria usando React.js, Flutter, Python, Django y PostgreSQL."
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Automatización Sanitaria y Facturación",
+            "tech": [ "React.js", "Flutter", "Python", "Django", "PostgreSQL" ],
+            "description": "Desarrollé una plataforma de gestión sanitaria con gestión de pacientes, citas, facturación, procesamiento de reclamos e integración HL7 usando Django REST APIs.",
+            "category": "Web"
+        },
+        {
+            "id": 2,
+            "title": "Sistema POS Offline",
+            "tech": [ "Angular", "Ionic", "Electron.js" ],
+            "description": "Aplicación de Punto de Venta (POS) con facturación, gestión KOT y almacenamiento local de datos usando Electron.js.",
+            "category": "Desktop"
+        },
+        {
+            "id": 3,
+            "title": "Sistema de Rastreo de Envíos",
+            "tech": [ "React.js", "Flutter" ],
+            "description": "Desarrollé aplicaciones web y móviles para el rastreo de envíos de importación y exportación con monitoreo en tiempo real.",
+            "category": "Mobile"
+        },
+        {
+            "id": 4,
+            "title": "Plataforma de Apuestas",
+            "tech": [ "Angular", "REST API" ],
+            "description": "Dashboard basado en Angular con autenticación, gestión de usuarios e integración de API REST.",
+            "category": "Web"
+        },
+        {
+            "id": 5,
+            "title": "App Creador de Currículums",
+            "tech": [ "Flutter" ],
+            "description": "Aplicación Flutter para crear, editar, previsualizar y exportar currículums profesionales usando plantillas personalizables.",
+            "category": "Mobile"
+        },
+        {
+            "id": 6,
+            "title": "Gestor de Bóveda",
+            "tech": [ "Flutter" ],
+            "description": "Aplicación segura de gestión de documentos y contraseñas con almacenamiento local encriptado.",
+            "category": "Mobile"
+        },
+        {
+            "id": 7,
+            "title": "App Auto Scroll",
+            "tech": [ "Flutter" ],
+            "description": "Aplicación que desplaza automáticamente el contenido de la pantalla con velocidad ajustable para lectura manos libres.",
+            "category": "Mobile"
+        },
+        {
+            "id": 8,
+            "title": "Portal de Empleo",
+            "tech": [ "Flutter", "REST API" ],
+            "description": "Aplicación de portal de empleo basada en Flutter con búsqueda, filtros avanzados, perfiles de usuario e integración API.",
+            "category": "Mobile"
+        },
+        {
+            "id": 9,
+            "title": "Sistema de Monitoreo de Fugas de Gas",
+            "tech": [ "Embedded Systems", "IoT" ],
+            "description": "Sistema IoT para prevenir accidentes industriales causados por fugas de gas. Proyecto desarrollado bajo la mentoría de IBM.",
+            "category": "Other"
+        },
+        {
+            "id": 10,
+            "title": "Traductor de Gestos con Guantes Inteligentes",
+            "tech": [ "Flex Sensors", "GSM Module" ],
+            "description": "Sistema de guantes inteligentes que traduce gestos de las manos en mensajes de texto usando sensores flexibles.",
+            "category": "Other"
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "institution": "University College of Engineering Kanchipuram",
+            "degree": "Ingeniería en Electrónica (B.E.)",
+            "field": "Electronics and Communication Engineering",
+            "period": "06/2019 – 06/2023",
+            "details": "CGPA: 8.47/10"
+        },
+        {
+            "id": 2,
+            "institution": "Dhivya Matric Higher Secondary School",
+            "degree": "Certificado de Secundaria (HSC)",
+            "field": "State Board",
+            "period": "2018 – 2019",
+            "details": "87.6%"
+        },
+        {
+            "id": 3,
+            "institution": "Annai Renugambal Matric Higher Secondary School",
+            "degree": "Certificado de Escuela (SSLC)",
+            "field": "State Board",
+            "period": "2016 – 2017",
+            "details": "93.4%"
+        }
+    ],
+    "certifications": [
+        { "id": 1, "name": "Programación en Python", "issuer": "Edu Ex", "date": "2023" },
+        { "id": 2, "name": "Diseño Web Responsivo", "issuer": "FreeCodeCamp", "date": "2023" },
+        { "id": 3, "name": "Pasantía Mission Amrit Sarovar", "issuer": "Iniciativa Rejuvenecimiento", "date": "2022" },
+        { "id": 4, "name": "National Service Scheme (NSS)", "issuer": "University NSS Chapter", "date": "2022" }
+    ],
+    "achievements": [
+        "Obtuve el 1er lugar en el Concurso de Cuestionarios Técnicos de la universidad.",
+        "Logré el 60.2% en el TCS National Qualifier Test (TCS NQT).",
+        "Representante de Clase durante el año académico 2022–2023."
+    ]
+}
