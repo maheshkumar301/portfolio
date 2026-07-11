@@ -3,7 +3,7 @@ import { FiGithub, FiLinkedin, FiMail, FiArrowUp } from 'react-icons/fi';
 import { useLanguage } from '../../context/LanguageContext';
 
 export const Footer: React.FC = () => {
-  const { data: portfolioData, t } = useLanguage();
+  const { data: portfolioData } = useLanguage();
   const currentYear = new Date().getFullYear();
   const { personalInfo } = portfolioData;
 

@@ -10,7 +10,8 @@ export type ThemeName =
   | 'minimal-white'
   | 'github-dark'
   | 'material-design'
-  | 'matrix';
+  | 'matrix'
+  | 'mocha-brown';
 
 export type ThemeMode = 'light' | 'dark';
 

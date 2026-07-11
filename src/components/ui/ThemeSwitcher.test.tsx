@@ -2,7 +2,6 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { ThemeProvider } from '../../context/ThemeContext';
-import React from 'react';
 
 describe('ThemeSwitcher Component', () => {
   it('renders the theme toggle button', () => {

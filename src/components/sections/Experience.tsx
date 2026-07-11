@@ -2,7 +2,6 @@ import React from 'react';
 import { SectionHeading } from '../ui/SectionHeading';
 import { GlassCard } from '../ui/GlassCard';
 import { useLanguage } from '../../context/LanguageContext';
-import { motion } from 'framer-motion';
 import { FiBriefcase, FiCalendar } from 'react-icons/fi';
 
 export const Experience: React.FC = () => {

@@ -1,14 +1,13 @@
 import { render, screen, fireEvent } from '@testing-library/react';
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach } from 'vitest';
 import { ThemeProvider, useTheme } from './ThemeContext';
-import React from 'react';
 
 const TestComponent = () => {
   const { mode, toggleMode, theme } = useTheme();
   return (
     <div>
       <span data-testid="mode">{mode}</span>
-      <span data-testid="theme">{theme.id}</span>
+      <span data-testid="theme">{theme}</span>
       <button onClick={toggleMode}>Toggle Mode</button>
     </div>
   );

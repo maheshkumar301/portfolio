@@ -1,7 +1,6 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { LanguageProvider, useLanguage } from './LanguageContext';
-import React from 'react';
 
 const TestComponent = () => {
   const { language, setLanguage, t } = useLanguage();

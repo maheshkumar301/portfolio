@@ -6,7 +6,13 @@ import { LanguageSwitcher } from '../ui/LanguageSwitcher';
 import { useLanguage } from '../../context/LanguageContext';
 import { useLocation, useNavigate, Link } from 'react-router-dom';
 
-const navLinks = [
+interface NavLink {
+  name: string;
+  href: string;
+  isRoute?: boolean;
+}
+
+const navLinks: NavLink[] = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
   { name: 'Skills', href: '#skills' },

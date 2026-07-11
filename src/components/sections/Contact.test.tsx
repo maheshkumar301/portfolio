@@ -2,7 +2,6 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { Contact } from './Contact';
 import { LanguageProvider } from '../../context/LanguageContext';
-import React from 'react';
 
 // Mock window.location
 Object.defineProperty(window, 'location', {

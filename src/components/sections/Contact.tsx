@@ -8,7 +8,7 @@ import { FiMail, FiPhone, FiMapPin, FiSend } from 'react-icons/fi';
 export const Contact: React.FC = () => {
   const { t, data: portfolioData } = useLanguage();
   const { personalInfo } = portfolioData;
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {

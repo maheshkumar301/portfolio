@@ -336,5 +336,33 @@ export const themes: Record<ThemeName, ThemeConfig> = {
       cardBg: 'rgba(10, 10, 10, 0.8)',
       cardBorder: 'rgba(0, 255, 65, 0.3)'
     }
+  },
+  'mocha-brown': {
+    name: 'mocha-brown',
+    displayName: 'Mocha Brown',
+    light: {
+      primary: '#8B4513',
+      primaryForeground: '#ffffff',
+      accent: '#D2691E',
+      bgPrimary: '#fdf8f5',
+      bgSecondary: '#f5e6d3',
+      textPrimary: '#3e2723',
+      textSecondary: '#5d4037',
+      border: '#d7ccc8',
+      cardBg: 'rgba(255, 255, 255, 0.8)',
+      cardBorder: 'rgba(139, 69, 19, 0.2)'
+    },
+    dark: {
+      primary: '#D2B48C',
+      primaryForeground: '#3e2723',
+      accent: '#CD853F',
+      bgPrimary: '#271408',
+      bgSecondary: '#3e2723',
+      textPrimary: '#efebe9',
+      textSecondary: '#bcaaa4',
+      border: '#5d4037',
+      cardBg: 'rgba(62, 39, 35, 0.8)',
+      cardBorder: 'rgba(210, 180, 140, 0.3)'
+    }
   }
 };

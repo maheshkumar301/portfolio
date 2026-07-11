@@ -26,7 +26,7 @@ export const CustomCursor: React.FC = () => {
         target.closest('button') ||
         target.classList.contains('interactive');
         
-      setIsHovering(isInteractive);
+      setIsHovering(!!isInteractive);
     };
 
     const handleMouseLeave = () => setIsVisible(false);
